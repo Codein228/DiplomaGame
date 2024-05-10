@@ -1,0 +1,511 @@
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "BeeDriver" } },
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-2" } },
+{ "pid": 0, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 0, "tid": 1, "ts": 1713398545542375, "dur": 1118604, "ph": "X", "name": "Build Player", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398545542572, "dur": 25278, "ph": "X", "name": "WriteBuildProgramData", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398545567852, "dur": 31677, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398545599595, "dur": 172392, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398545771989, "dur": 875947, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398546647937, "dur": 13041, "ph": "X", "name": "Finish", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398546661246, "dur": 11, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
+{ "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 35942, "tid": 1, "ts": 1713398545667840, "dur": 83191, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545668667, "dur": 34052, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545735183, "dur": 3329, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545738514, "dur": 12511, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545739068, "dur": 11544, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545754426, "dur": 1573, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1713398545753791, "dur": 2237, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398546661309, "dur": 117, "ph": "X", "name": "buildprogram0.traceevents", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1713398545825714, "dur":821, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398545826541, "dur":28, "ph":"X", "name": "Tundra",  "args": { "detail":"RemoveStaleOutputs" }}
+,{ "pid":12345, "tid":0, "ts":1713398545826579, "dur":11, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1713398545826590, "dur":294, "ph":"X", "name": "Tundra",  "args": { "detail":"BuildQueueInit" }}
+,{ "pid":12345, "tid":0, "ts":1713398545826909, "dur":410, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398545827320, "dur":0, "ph":"X", "name": "SortWorkingStack",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546628683, "dur":219, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546628902, "dur":94, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546628996, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546628999, "dur":5, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629004, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629005, "dur":5, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629010, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629011, "dur":5, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629016, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629017, "dur":3, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629020, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629022, "dur":4, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629026, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629027, "dur":3, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629030, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629032, "dur":4, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629036, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629037, "dur":3, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629040, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629041, "dur":4, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629045, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629047, "dur":4, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629051, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629052, "dur":4, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629056, "dur":0, "ph":"X", "name": "SharedResourceDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629069, "dur":2, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546629083, "dur":750, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1713398545827200, "dur":173, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545827373, "dur":1445, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545828818, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1713398545828844, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545831599, "dur":1269, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1713398545832879, "dur":8, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1713398545832888, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545833050, "dur":1877, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1713398545834941, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545834963, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545834967, "dur":15554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545850535, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545850548, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545850553, "dur":3509, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545854077, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545854090, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545854095, "dur":3003, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545857116, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545857128, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545857133, "dur":4024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545861175, "dur":94756, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545955937, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1713398545955945, "dur":1440, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1713398545957398, "dur":671296, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545827352, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545827352, "dur":1420, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545828782, "dur":0, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1713398545828805, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545829017, "dur":139, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1713398545829159, "dur":9, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1713398545829169, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545829626, "dur":2391, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1713398545832020, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1713398545832038, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545833149, "dur":1129, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1713398545834292, "dur":18, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545834313, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545834655, "dur":1768, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545836458, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545836483, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545836685, "dur":1726, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545838430, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545838453, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545838457, "dur":3338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545841811, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545841851, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545841856, "dur":4063, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545845943, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545845961, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545845969, "dur":3015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545849001, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545849017, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545849024, "dur":3717, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545852756, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545852771, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545852776, "dur":3346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545856141, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545856155, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545856160, "dur":4270, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545860447, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545860460, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545860466, "dur":2729, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545863210, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545863228, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545863237, "dur":1449, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545864706, "dur":24, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545864901, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545864906, "dur":4921, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545869842, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545869857, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545869862, "dur":910, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545870784, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545870798, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545870802, "dur":956, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545871770, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545871782, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545871786, "dur":906, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545872704, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545872721, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545872725, "dur":1114, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545873852, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545873865, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545873872, "dur":1608, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545875494, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545875506, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398545875510, "dur":948, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398545876469, "dur":747415, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398546623887, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1713398546623893, "dur":4724, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1713398546628629, "dur":1, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":2, "ts":1713398546628630, "dur":0, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545827637, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545827638, "dur":1174, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545828813, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1713398545828843, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545831552, "dur":1714, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1713398545833279, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1713398545833294, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545833299, "dur":2003, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1713398545835319, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1713398545835335, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1713398545836102, "dur":738167, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1713398546574284, "dur":54397, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545828272, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545828272, "dur":541, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545828814, "dur":35, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1713398545828852, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545835311, "dur":2016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1713398545837375, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545837408, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545837414, "dur":2179, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545839621, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545839636, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545839640, "dur":2961, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545842616, "dur":146973, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545989593, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1713398545989599, "dur":1088, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1713398545990703, "dur":637994, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545827501, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545827501, "dur":1316, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545828817, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1713398545828846, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545834731, "dur":2946, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1713398545837728, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545837750, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545837755, "dur":3308, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545841076, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545841091, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545841096, "dur":4266, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545845376, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545845394, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545845399, "dur":2977, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545848390, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545848405, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545848412, "dur":3678, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545852105, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545852118, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545852177, "dur":3785, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545855976, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545855990, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545855995, "dur":4697, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545860706, "dur":103043, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545963753, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1713398545963759, "dur":1018, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1713398545964790, "dur":663892, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545827795, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545827795, "dur":980, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545828782, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1713398545828818, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545831628, "dur":1572, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1713398545833215, "dur":18, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1713398545833235, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545833241, "dur":1958, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1713398545835212, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride.exe" }}
+,{ "pid":12345, "tid":6, "ts":1713398545835228, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545835231, "dur":2823, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride.exe" }}
+,{ "pid":12345, "tid":6, "ts":1713398545838068, "dur":18, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545838089, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545838095, "dur":3247, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545841355, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545841368, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545841373, "dur":3645, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545845036, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545845063, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545845068, "dur":2857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545847942, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545847958, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545847964, "dur":3648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545851625, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545851638, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545851642, "dur":3836, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545855492, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545855505, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545855510, "dur":3779, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545859304, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545859318, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398545859323, "dur":3253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398545862592, "dur":168750, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398546031345, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1713398546031352, "dur":1160, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":6, "ts":1713398546032529, "dur":596167, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545827980, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545827980, "dur":838, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545828822, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1713398545828852, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545835127, "dur":2331, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1713398545837476, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545837495, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545837501, "dur":2774, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545840292, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545840318, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545840323, "dur":3072, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545843411, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545843428, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545843433, "dur":3349, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545846809, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545846825, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545846832, "dur":3449, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545850295, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545850309, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545850363, "dur":4094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545854471, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545854494, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545854507, "dur":4059, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545858583, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545858597, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545858602, "dur":4695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545863314, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545863327, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545863333, "dur":5608, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545868954, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545868968, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545868973, "dur":1837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545870823, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545870836, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545870841, "dur":1212, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545872065, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545872077, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545872081, "dur":2904, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545875012, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545875035, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545875039, "dur":1168, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545876221, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545876237, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545876242, "dur":2962, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1713398545879219, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":7, "ts":1713398545879232, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545879237, "dur":16391, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":7, "ts":1713398545895657, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/resources.resource" }}
+,{ "pid":12345, "tid":7, "ts":1713398545895680, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545895684, "dur":13063, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/resources.resource" }}
+,{ "pid":12345, "tid":7, "ts":1713398545908778, "dur":137, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/resources.assets" }}
+,{ "pid":12345, "tid":7, "ts":1713398545908918, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545908926, "dur":2350, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/resources.assets" }}
+,{ "pid":12345, "tid":7, "ts":1713398545911299, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/level0.resS" }}
+,{ "pid":12345, "tid":7, "ts":1713398545911313, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545911320, "dur":3894, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/level0.resS" }}
+,{ "pid":12345, "tid":7, "ts":1713398545915240, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/level0" }}
+,{ "pid":12345, "tid":7, "ts":1713398545915253, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545915259, "dur":1784, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/level0" }}
+,{ "pid":12345, "tid":7, "ts":1713398545917063, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":7, "ts":1713398545917082, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545917091, "dur":2139, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":7, "ts":1713398545919248, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/boot.config" }}
+,{ "pid":12345, "tid":7, "ts":1713398545919329, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1713398545919335, "dur":9162, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/boot.config" }}
+,{ "pid":12345, "tid":7, "ts":1713398545928522, "dur":700138, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545828426, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545828427, "dur":403, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545828830, "dur":17, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1713398545828849, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545834992, "dur":2241, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1713398545837261, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545837280, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545837289, "dur":2297, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545839604, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545839623, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545839630, "dur":2739, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545842387, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545842403, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545842409, "dur":4533, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545846962, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545846976, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545846981, "dur":3025, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545850025, "dur":17, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545850044, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545850051, "dur":3164, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545853228, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545853240, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545853245, "dur":3601, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545856872, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545856894, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545856905, "dur":3745, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545860664, "dur":73277, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545933947, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1713398545933957, "dur":948, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":8, "ts":1713398545934921, "dur":693774, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545828155, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545828155, "dur":619, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545828782, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":9, "ts":1713398545828828, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545831253, "dur":958, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":9, "ts":1713398545832221, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":9, "ts":1713398545832234, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545832786, "dur":1785, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":9, "ts":1713398545834586, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545834611, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545834701, "dur":5495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545840212, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545840249, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545840255, "dur":2890, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545843160, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545843175, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545843181, "dur":4425, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545847621, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545847642, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545847647, "dur":3446, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545851110, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545851124, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545851129, "dur":3154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545854296, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545854309, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545854313, "dur":3351, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545857679, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545857691, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545857696, "dur":3788, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545861497, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545861512, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545861519, "dur":1852, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545863384, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545863397, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545863402, "dur":5388, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545868810, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545868826, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545868834, "dur":1695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545870542, "dur":9, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545870553, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545870558, "dur":803, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545871371, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545871432, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545871437, "dur":901, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545872349, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545872361, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545872365, "dur":2593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545874971, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545874983, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545874989, "dur":1068, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545876070, "dur":9, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545876081, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545876085, "dur":2754, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":9, "ts":1713398545878854, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":9, "ts":1713398545878868, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545878917, "dur":912, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":9, "ts":1713398545879842, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":9, "ts":1713398545879854, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1713398545879859, "dur":63580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":9, "ts":1713398545943457, "dur":685226, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545828581, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545828582, "dur":234, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545828817, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":10, "ts":1713398545828847, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545835272, "dur":2621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":10, "ts":1713398545837910, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545837927, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545837931, "dur":2888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545840838, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545840862, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545840867, "dur":3219, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545844109, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545844123, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545844129, "dur":3449, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545847599, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545847613, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545847618, "dur":2988, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545850619, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545850631, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545850635, "dur":4030, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545854682, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545854696, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545854752, "dur":3335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545858100, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545858112, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545858117, "dur":3512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545861643, "dur":86174, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545947822, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1713398545947831, "dur":1075, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":10, "ts":1713398545948923, "dur":679764, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545828740, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545828741, "dur":74, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545828815, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":11, "ts":1713398545828847, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545831553, "dur":1937, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":11, "ts":1713398545833505, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":11, "ts":1713398545833524, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545833531, "dur":1445, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":11, "ts":1713398545834989, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":11, "ts":1713398545835005, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545835008, "dur":3056, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":11, "ts":1713398545838086, "dur":20, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545838109, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545838115, "dur":3328, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545841457, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545841470, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545841474, "dur":3223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545844716, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545844734, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545844742, "dur":2670, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545847432, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545847447, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545847452, "dur":3888, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545851353, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545851366, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545851370, "dur":3228, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545854611, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545854624, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545854628, "dur":3317, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545857959, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545857972, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545857976, "dur":4635, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545862668, "dur":2076, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545864845, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545864856, "dur":22917, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":11, "ts":1713398545887794, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":11, "ts":1713398545887810, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545887817, "dur":4406, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":11, "ts":1713398545892244, "dur":83, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":11, "ts":1713398545892329, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545892639, "dur":1673, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":11, "ts":1713398545894335, "dur":1245, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":11, "ts":1713398545895586, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545895595, "dur":9161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":11, "ts":1713398545904783, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":11, "ts":1713398545904799, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545904807, "dur":13432, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":11, "ts":1713398545918258, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":11, "ts":1713398545918297, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1713398545918304, "dur":8229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":11, "ts":1713398545926563, "dur":702099, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545828810, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545828810, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1713398545828839, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545831563, "dur":1964, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1713398545833541, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":12, "ts":1713398545833554, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545833559, "dur":1772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":12, "ts":1713398545835345, "dur":17, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545835364, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545836070, "dur":2175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545838260, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545838314, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545838320, "dur":2768, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545841105, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545841119, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545841124, "dur":3570, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545844717, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545844740, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545844782, "dur":2827, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545847623, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545847644, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545847649, "dur":3909, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545851570, "dur":10, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545851582, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545851586, "dur":3632, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545855234, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545855249, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545855255, "dur":3811, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545859083, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545859101, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545859108, "dur":3848, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545862970, "dur":113553, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545976527, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1713398545976532, "dur":1782, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/bukov/Desktop/Ride/Ride_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":12, "ts":1713398545978337, "dur":650326, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1713398546630529, "dur":1307, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 0, "tid": 1, "ts": 1713398546661466, "dur": 461, "ph": "X", "name": "backend_profiler1.traceevents", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1713398546661236, "dur": 704, "ph": "X", "name": "Write chrome-trace events", "args": {} },
