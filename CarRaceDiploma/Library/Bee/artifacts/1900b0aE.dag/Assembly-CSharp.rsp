@@ -456,6 +456,7 @@
 "Assets/RealisticCarControllerV3/Scripts/RCC_WheelCamera.cs"
 "Assets/RealisticCarControllerV3/Scripts/RCC_WheelCollider.cs"
 "Assets/Scripts/CarShop/CarAnimation.cs"
+"Assets/Scripts/CarShop/CarModel.cs"
 "Assets/Scripts/CarShop/CarSelector.cs"
 "Assets/Scripts/Interfaces/IInteractable.cs"
 "Assets/Scripts/Player/LightSwitch.cs"

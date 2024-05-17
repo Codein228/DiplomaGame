@@ -1,9 +1,6 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using System.IO;
 using System.Runtime.Serialization.Formatters.Binary;
-using Unity.IO.LowLevel.Unsafe;
 using UnityEngine;
 
 public class SaveManager : MonoBehaviour
@@ -17,7 +14,7 @@ public class SaveManager : MonoBehaviour
         if (instance != null && instance != this)
             Destroy(gameObject);
         else
-        instance = this;
+            instance = this;
 
         DontDestroyOnLoad(gameObject);
         Load();
@@ -25,13 +22,13 @@ public class SaveManager : MonoBehaviour
 
     public void Load()
     {
-        if(File.Exists(Application.persistentDataPath + "/playerData.dat"))
+        if (File.Exists(Application.persistentDataPath + "/playerData.dat"))
         {
             BinaryFormatter bf = new BinaryFormatter();
             FileStream file = File.Open(Application.persistentDataPath + "/playerData.dat", FileMode.Open);
             PlayerData_Storage data = (PlayerData_Storage)bf.Deserialize(file);
 
-            currentCar = data.curentCar;
+            currentCar = data.currentCar;
             file.Close();
         }
     }
@@ -39,10 +36,10 @@ public class SaveManager : MonoBehaviour
     public void Save()
     {
         BinaryFormatter bf = new BinaryFormatter();
-        FileStream file = File.Create(Application.persistentDataPath + "/playerInfo.dat");
+        FileStream file = File.Create(Application.persistentDataPath + "/playerData.dat");
 
         PlayerData_Storage data = new PlayerData_Storage();
-        data.curentCar = currentCar;
+        data.currentCar = currentCar;
 
         bf.Serialize(file, data);
         file.Close();
@@ -53,5 +50,5 @@ public class SaveManager : MonoBehaviour
 
 class PlayerData_Storage
 {
-    public int curentCar;
+    public int currentCar;
 }
